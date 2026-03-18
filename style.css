@@ -1,0 +1,30 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+}
+
+canvas {
+    border: 3px solid black;
+    background: white;
+    
+    /* FILTRE CSS */
+    filter: drop-shadow(10px 10px 10px gray) brightness(1.1);
+    
+    /* TRANSFORMARE */
+    transform: scale(1);
+    transition: transform 0.3s;
+}
+
+canvas:hover {
+    transform: scale(1.05) rotate(1deg);
+}
+
+h1 {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { color: black; }
+    to { color: green; text-shadow: 0 0 10px lime; }
+}
